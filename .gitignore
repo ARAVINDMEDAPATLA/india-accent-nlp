@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large data & generated features (download / regenerate locally)
+IndicAccentDb/
+data/
+*.wav
+*.flac
+*.mp3
+*.zip
+
+# Feature CSVs (large; regenerate by running notebook)
+indic_mfcc_features.csv
+indic_hubert_features.csv
+indic_hubert_partial.csv
+mfcc_features.csv
+durations.csv
+f0_subset.csv
+
+# Models / cache
+*.pt
+*.pth
+.cache/
+huggingface/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+kaggle.json
