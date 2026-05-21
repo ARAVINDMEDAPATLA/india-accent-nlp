@@ -89,7 +89,7 @@ Also supported: `My Drive/IndicAccentDb/` (without `NLP_PROJECT` folder).
 1. Clone this repository in Colab:
 
 ```python
-!git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+!git clone https://github.com/ARAVINDMEDAPATLA/india-accent-nlp.git
 %cd YOUR_REPO
 !pip install -r requirements.txt -q
 ```
@@ -105,7 +105,7 @@ Also supported: `My Drive/IndicAccentDb/` (without `NLP_PROJECT` folder).
 ## For teammates — run on their laptop (no Drive access)
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git clone https://github.com/ARAVINDMEDAPATLA/india-accent-nlp.git
 cd YOUR_REPO
 python -m venv .venv
 .venv\Scripts\activate
@@ -124,7 +124,7 @@ Each person has their own dataset folder under `IndicAccentDb/` — nothing is p
 ## Quick start — Local (Windows)
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git clone https://github.com/ARAVINDMEDAPATLA/india-accent-nlp.git
 cd YOUR_REPO
 
 python -m venv .venv
@@ -171,7 +171,7 @@ git add .
 git status          # confirm: no .csv, .wav, IndicAccentDb/
 git commit -m "Indic accent NLP project with Drive-backed deployment"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git remote add origin https://github.com/ARAVINDMEDAPATLA/india-accent-nlp.git
 git push -u origin main
 ```
 
@@ -243,4 +243,4 @@ Main libraries: `torch`, `transformers`, `librosa`, `soundfile`, `pandas`, `scik
 
 Your Name — IIIT / NLP Project
 
-Replace `YOUR_USERNAME/YOUR_REPO` in clone URLs with your actual GitHub repository.
+Repository: [ARAVINDMEDAPATLA/india-accent-nlp](https://github.com/ARAVINDMEDAPATLA/india-accent-nlp)
